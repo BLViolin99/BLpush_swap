@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 12:28:52 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/25 12:32:08 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/27 22:35:59 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,9 +19,13 @@
 
 typedef struct s_stack
 {
-	int				value;
-	int				index;
+	int				content;
+	int				indx;
 	struct s_stack	*next;
 }	t_stack;
+
+
+void	ps_lstadd_front(t_stack **lst, t_stack *new);
+t_stack	*ps_lstnew(int content, int indx);
 
 #endif

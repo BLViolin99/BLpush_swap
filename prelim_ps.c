@@ -1,17 +1,17 @@
 #include <stdio.h>
 #include "push_swap.h"
-void	ps_lstadd_front(t_stack **lst, t_stack *new);
-t_stack	*ps_lstnew(int content, int indx);
 
-void	build_list(t_stack *alist, int content, int indx)
+static void	build_list(t_stack **alist, int content, int indx)
 {
 	t_stack	*newnode;
 
 	newnode = ps_lstnew(content, indx);
-	ps_lstadd_front(&alist, newnode);
+	if (!newnode)
+		return ;
+	ps_lstadd_back(alist, newnode);
 }
 
-float compute_disorder(t_stack *alist, int *a,  int n)
+static float compute_disorder(t_stack **alist, int *a,  int n)
 {
 	ssize_t	mistakes;
 	ssize_t	tot_pairs;
@@ -33,7 +33,7 @@ float compute_disorder(t_stack *alist, int *a,  int n)
 			j--;
 		}
 		j = i + 1;
-		while (j < 12)
+		while (j < n)
 		{
 			tot_pairs += 1;
 			printf("%d, %d ; %d\n", i, a[i], a[j]);
@@ -60,7 +60,7 @@ int	main(void)
 	int		i = 0;
 	t_stack	*ptr = NULL;
 	
-	disorder = compute_disorder(ptr, a, n);
+	disorder = compute_disorder(&ptr, a, n);
 	printf ("The array is in disorder of:  %f\n", disorder);
 	printf ("\n The NODES created:\n");
 	while (i < n)

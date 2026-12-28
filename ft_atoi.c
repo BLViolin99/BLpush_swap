@@ -6,11 +6,11 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/17 15:14:30 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/02 16:02:41 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/28 12:21:45 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "push_swap.h"
 
 int	ft_atoi(const char *str)
 {

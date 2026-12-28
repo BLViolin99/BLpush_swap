@@ -6,11 +6,11 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 14:14:54 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/02 23:45:33 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/28 12:22:11 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "push_swap.h"
 
 char	*ft_strchr(const char *s, int c)
 {

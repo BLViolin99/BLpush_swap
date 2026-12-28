@@ -6,18 +6,12 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 12:32:52 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/25 12:33:09 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/28 17:45:12 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// Use this file to test sorting algorithms
-// A. Parse input from user. Detect if valid and count elements 'n'
-
-// A.
-#include <unistd.h>
-#include <stdlib.h>
-#include <stdio.h>
 #include "push_swap.h"
+#include <stdio.h>
 
 int	main(int argc, char **argv)
 {

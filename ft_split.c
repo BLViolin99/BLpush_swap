@@ -6,11 +6,11 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 16:21:35 by blarson           #+#    #+#             */
-/*   Updated: 2026/11/26 18:52:18 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/28 12:21:57 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "push_swap.h"
 
 static int	count_words(char const *str, char c)
 {

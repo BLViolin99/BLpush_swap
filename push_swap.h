@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 12:28:52 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/28 16:30:35 by blarson          ###   ########.fr       */
+/*   Updated: 2026/12/31 10:47:36 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@
 # include <stdlib.h>
 # include <unistd.h>
 # include <stdint.h>
+# include "libft/libft.h"
 
 typedef struct s_stack
 {

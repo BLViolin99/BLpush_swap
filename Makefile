@@ -6,7 +6,7 @@
 #    By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/22 20:27:20 by blarson           #+#    #+#              #
-#    Updated: 2026/12/31 10:50:05 by blarson          ###   ########.fr        #
+#    Updated: 2026/12/31 16:05:09 by blarson          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -19,8 +19,7 @@ CFLAGS		= -Wall -Wextra -Werror
 LIBFT_DIR	= libft
 LIBFT		= $(LIBFT_DIR)/libft.a
 
-SRCS		= prelim_ps.c ps_lstadd_back.c ps_lstadd_front.c \
-				ps_lstnew.c swap_top.c \
+SRCS		= prelim_ps.c ps_lstnew.c swap_top.c \
 
 OBJS		= $(SRCS:.c=.o)
 

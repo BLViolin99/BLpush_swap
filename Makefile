@@ -6,7 +6,7 @@
 #    By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/22 20:27:20 by blarson           #+#    #+#              #
-#    Updated: 2026/12/29 16:08:18 by blarson          ###   ########.fr        #
+#    Updated: 2026/12/31 10:50:05 by blarson          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -38,7 +38,7 @@ $(NAME): $(OBJS) $(LIBFT)
 
 clean:
 	rm -f $(OBJS)
-	$(MAKE) -C $(LIBFT_CIR) clean
+	$(MAKE) -C $(LIBFT_DIR) clean
 fclean: clean
 	rm -f $(NAME)
 	$(MAKE) -C $(LIBFT_DIR) fclean

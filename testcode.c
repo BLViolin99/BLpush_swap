@@ -6,14 +6,14 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 12:32:52 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/28 23:37:08 by blarson          ###   ########.fr       */
+/*   Updated: 2027/01/01 20:39:58 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 #include <stdio.h>
 
-void	parse_string(const char *str, int *elements, int ind)
+void	parse_string(const char *str, int *merge, int ind)
 {
 	int	i;
 
@@ -26,14 +26,15 @@ void	parse_string(const char *str, int *elements, int ind)
 
 int	main(int argc, char **argv)
 {
-	char	**elements;
+	char	*merge;
 	int		ind;
 	int		j;
 
+	merge = NULL;
 	i = 1;
 	while (i < argc)
 	{
-		if (ft_strchr(argv[i], ' ') != NULL || ft_strchr(argv[i], ',' != NULL))
+		if (ft_strchr(argv[i], ' ') != NULL)
 			parse_string(argv[i], elements, &ind);
 		i++;
 	}

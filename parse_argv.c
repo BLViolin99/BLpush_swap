@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 16:15:09 by blarson           #+#    #+#             */
-/*   Updated: 2026/12/31 18:58:25 by blarson          ###   ########.fr       */
+/*   Updated: 2027/01/01 20:39:58 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,39 +16,70 @@
 char	*join_argv(char **argv)
 {
 	int		i;
-	char	*result;
+	char	*merge;
 
 	i = 1;
-	result = argv[1];
+	merge = argv[1];
 	while (argv[i + 1] != NULL)
 	{
-		result = ft_strjoin(result, " ");
-		result = ft_strjoin(result, argv[i + 1]);
+		merge = ft_strjoin(merge, " ");
+		merge = ft_strjoin(merge, argv[i + 1]);
 		i++;
 	}
-	return (result)
+	return (merge);
+}
+
+static int	count_words(char const *str, char c)
+{
+	int	inword;
+	int	count;
+
+	inword = 0;
+	count = 0;
+	while (*str)
+	{
+		if (*str != c && !inword)
+		{
+			count++;
+			inword = 1;
+		}
+		else if (*str == c)
+			inword = 0;
+		str++;
+	}
+	return (count);
 }
 
 int	parse_inp(char *merge)
 {
-	int	n;
+	int	i = 0;
 	char	**elements;
 
-	n = 0;
 	elements = NULL;
-	elements = ps_split(merge, "\t ,");
-
-
-
+	elements = ft_split(merge, ' ');
+	while (i < n)
+	{
+		printf("Elem %d:  %s\n", i, elements[i]);
+		i++;
+	}
+	printf("\n");
+	return (n);
 }
+
 
 int	main(int argc, char **argv)
 {
-	(void)argc;
 	char	*merge;
 	int		n;
 
-	merge = join_argv(argv); 
-	n = parse_inp(merge, elements)
-	
+	if (argc < 2)
+	{
+		printf("ERROR: Invalid input\n");
+		return (1);
+	}
+	merge = join_argv(argv);
+	printf("MERGE: %s\n", merge);
+	n = count_words(merge, ' ');
+	printf("Elements:  %d\n", n);
+	return (0);
 }

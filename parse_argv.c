@@ -6,7 +6,7 @@
 /*   By: blarson <blarson@student.42kl.edu.my>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 16:15:09 by blarson           #+#    #+#             */
-/*   Updated: 2027/01/01 20:39:58 by blarson          ###   ########.fr       */
+/*   Updated: 2027/01/01 22:37:41 by blarson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,12 +50,12 @@ static int	count_words(char const *str, char c)
 	return (count);
 }
 
-int	parse_inp(char *merge)
+int	parse_inp(char *merge, **elements)
 {
-	int	i = 0;
-	char	**elements;
+	int		n;
+	int		i = 0;
 
-	elements = NULL;
+	n = count_words(merge, ' ');
 	elements = ft_split(merge, ' ');
 	while (i < n)
 	{
@@ -66,12 +66,31 @@ int	parse_inp(char *merge)
 	return (n);
 }
 
+int	valid_elem(char **elements, int n)
+{
+	int	i;
+	//elements[0] & elements[n-1] - for 
+
+	i = 0;
+	while (i < n)
+	{
+		while (elements[i] != '\0')
+		{
+			if (!is_digit(&elements[i]))
+				//check if --bench, --simple, --complex, --adaptive
+			else if ()
+		}
+	}
+}
+
 
 int	main(int argc, char **argv)
 {
 	char	*merge;
 	int		n;
+	char	**elements;
 
+	elements = NULL;
 	if (argc < 2)
 	{
 		printf("ERROR: Invalid input\n");
@@ -79,7 +98,9 @@ int	main(int argc, char **argv)
 	}
 	merge = join_argv(argv);
 	printf("MERGE: %s\n", merge);
-	n = count_words(merge, ' ');
+	n = parse_inp(merge, elements);
 	printf("Elements:  %d\n", n);
+	n = valid_elem(elements, n);
+
 	return (0);
 }
